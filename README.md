@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Kaushik 👋
 
-<!--
-**KaushikNaik2/KaushikNaik2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an IT Engineering Undergrad specializing in backend system architecture, API design, and secure infrastructure. I prefer extensive planning, defining strict API contracts, and writing robust documentation before writing syntax. 
 
-Here are some ideas to get you started:
+### 🛠️ Core Stack & Tools
+*   **Backend:** Java, Spring Boot, Python, FastAPI
+*   **Infrastructure & Networking:** Linux (Arch), Bash, Tailscale, Zero-Trust Meshes
+*   **Database:** MySQL, Supabase (PostgreSQL)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 What I'm Currently Working On
+*   **Federated Learning:** Architecting a privacy-preserving financial fraud detection model using the Flower framework to securely simulate cross-institutional data training.
+*   **AI DevSecOps Pipelines:** Building fault-tolerant, remote-triggered Python orchestration engines to manage cloud-based LLM APIs (Google AI Studio / Gemini) via Aider. The pipeline handles dynamic rate-limiting and context management while enforcing strict Git quarantine branching over a Tailscale mesh.
+
+### 📫 Let's Connect
+*   **LinkedIn:** https://www.linkedin.com/in/kaushik-naik-0586b6289/
